@@ -1,0 +1,91 @@
+<svg width="1600" height="1200" viewBox="0 0 1600 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="1200" fill="#0B1117"/>
+  <rect width="1600" height="1200" fill="url(#bgNoise)" opacity="0.18"/>
+  <circle cx="1215" cy="189" r="356" fill="url(#glow1)"/>
+  <circle cx="1346" cy="910" r="412" fill="url(#glow2)" opacity="0.75"/>
+  <circle cx="954" cy="658" r="286" fill="url(#glow3)" opacity="0.38"/>
+
+  <g opacity="0.3">
+    <path d="M944 140H1480" stroke="#B6C2CF" stroke-opacity="0.18"/>
+    <path d="M876 220H1534" stroke="#B6C2CF" stroke-opacity="0.12"/>
+    <path d="M824 300H1508" stroke="#B6C2CF" stroke-opacity="0.08"/>
+    <path d="M778 380H1462" stroke="#B6C2CF" stroke-opacity="0.08"/>
+    <path d="M720 460H1420" stroke="#B6C2CF" stroke-opacity="0.08"/>
+    <path d="M670 540H1386" stroke="#B6C2CF" stroke-opacity="0.08"/>
+    <path d="M642 620H1360" stroke="#B6C2CF" stroke-opacity="0.08"/>
+    <path d="M620 700H1344" stroke="#B6C2CF" stroke-opacity="0.08"/>
+    <path d="M606 780H1336" stroke="#B6C2CF" stroke-opacity="0.08"/>
+    <path d="M590 860H1322" stroke="#B6C2CF" stroke-opacity="0.08"/>
+    <path d="M578 940H1310" stroke="#B6C2CF" stroke-opacity="0.08"/>
+  </g>
+
+  <g opacity="0.9">
+    <path d="M915 277C1047 190 1178 175 1333 222C1418 248 1492 293 1558 358" stroke="url(#line1)" stroke-width="2.5"/>
+    <path d="M789 896C896 803 989 758 1114 738C1243 718 1370 749 1528 842" stroke="url(#line2)" stroke-width="2.5"/>
+    <path d="M719 637C821 520 924 451 1048 414C1153 382 1269 380 1418 430" stroke="url(#line3)" stroke-width="1.6" opacity="0.8"/>
+  </g>
+
+  <g filter="url(#blurSoft)">
+    <path d="M1138 514L1266 302L1382 504L1260 715L1138 514Z" fill="#FF6A3D" fill-opacity="0.13"/>
+    <path d="M949 812L1039 659L1131 816L1039 972L949 812Z" fill="#7B8794" fill-opacity="0.12"/>
+  </g>
+
+  <g opacity="0.88">
+    <rect x="964" y="180" width="288" height="288" rx="34" stroke="#DEE7EF" stroke-opacity="0.14"/>
+    <rect x="1004" y="220" width="288" height="288" rx="34" fill="#111A23" fill-opacity="0.62" stroke="#DEE7EF" stroke-opacity="0.08"/>
+    <rect x="1262" y="566" width="156" height="156" rx="24" fill="#0F1821" stroke="#DEE7EF" stroke-opacity="0.08"/>
+    <rect x="1228" y="778" width="214" height="214" rx="28" fill="#101922" stroke="#DEE7EF" stroke-opacity="0.08"/>
+  </g>
+
+  <g opacity="0.95">
+    <path d="M1117 278L1242 373L1157 490L1032 396L1117 278Z" fill="url(#accentSolid)"/>
+    <path d="M1279 816L1376 875L1318 970L1220 910L1279 816Z" fill="#E8EEF4" fill-opacity="0.08"/>
+    <path d="M1306 610L1375 650L1336 718L1267 677L1306 610Z" fill="#E8EEF4" fill-opacity="0.12"/>
+  </g>
+
+  <defs>
+    <radialGradient id="glow1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1215 189) rotate(90) scale(356)">
+      <stop stop-color="#FF8C61"/>
+      <stop offset="1" stop-color="#FF8C61" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1346 910) rotate(90) scale(412)">
+      <stop stop-color="#1C2E40"/>
+      <stop offset="1" stop-color="#1C2E40" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow3" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(954 658) rotate(90) scale(286)">
+      <stop stop-color="#E8EEF4"/>
+      <stop offset="1" stop-color="#E8EEF4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="line1" x1="915" y1="277" x2="1558" y2="358" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF8F63" stop-opacity="0"/>
+      <stop offset="0.45" stop-color="#FF8F63"/>
+      <stop offset="1" stop-color="#F3F7FB" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="line2" x1="789" y1="896" x2="1528" y2="842" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F3F7FB" stop-opacity="0"/>
+      <stop offset="0.42" stop-color="#F3F7FB" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#FF8F63" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="line3" x1="719" y1="637" x2="1418" y2="430" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF8F63" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#B8C4D1" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#FF8F63" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="accentSolid" x1="1032" y1="278" x2="1242" y2="490" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF9A72"/>
+      <stop offset="1" stop-color="#FF5C2C"/>
+    </linearGradient>
+    <filter id="blurSoft" x="869" y="222" width="593" height="830" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+      <feGaussianBlur stdDeviation="40" result="effect1_foregroundBlur"/>
+    </filter>
+    <pattern id="bgNoise" width="160" height="160" patternUnits="userSpaceOnUse">
+      <path d="M0 159.5H160" stroke="white" stroke-opacity="0.05"/>
+      <path d="M159.5 0V160" stroke="white" stroke-opacity="0.05"/>
+      <circle cx="23" cy="31" r="1" fill="white" fill-opacity="0.08"/>
+      <circle cx="111" cy="74" r="1" fill="white" fill-opacity="0.05"/>
+      <circle cx="56" cy="128" r="1" fill="white" fill-opacity="0.06"/>
+    </pattern>
+  </defs>
+</svg>

@@ -1,0 +1,126 @@
+body.page-platform-login {
+    background:
+        radial-gradient(circle at top center, rgba(196, 28, 36, 0.18), transparent 24%),
+        linear-gradient(180deg, rgba(10, 13, 17, 0.38), rgba(10, 13, 17, 0.78)),
+        url('/img/back-auth.png') center center / cover no-repeat fixed;
+}
+
+body.page-platform-login .admin-login-shell {
+    min-height: 100vh;
+}
+
+body.page-platform-login .admin-login-panel {
+    display: flex;
+    min-height: 100vh;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 24px;
+}
+
+body.page-platform-login .admin-login-card-wrap {
+    width: 100%;
+    max-width: 392px;
+}
+
+body.page-platform-login .admin-login-brand {
+    display: block;
+    margin-bottom: 18px;
+}
+
+body.page-platform-login .admin-login-card {
+    border: 1px solid rgba(222, 231, 239, 0.08);
+    border-radius: 24px;
+    padding: 28px 26px 24px;
+    background: rgba(10, 14, 19, 0.72);
+    box-shadow: 0 20px 52px rgba(0, 0, 0, 0.34);
+    backdrop-filter: blur(12px);
+}
+
+body.page-platform-login .admin-login-title {
+    margin: 0 0 18px;
+    color: #f4f7fb;
+    font-size: 1.75rem;
+    font-weight: 600;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+}
+
+body.page-platform-login .admin-login-label {
+    margin-bottom: 8px;
+    color: rgba(228, 235, 242, 0.9);
+    font-size: 0.82rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+}
+
+body.page-platform-login .admin-login-card .form-control {
+    min-height: 50px;
+    border: 1px solid rgba(221, 229, 236, 0.1) !important;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.04) !important;
+    color: #f5f7fa !important;
+    box-shadow: none !important;
+}
+
+body.page-platform-login .admin-login-card .form-control::placeholder {
+    color: rgba(214, 223, 232, 0.4);
+}
+
+body.page-platform-login .admin-login-card .form-control:focus {
+    border-color: rgba(196, 28, 36, 0.6) !important;
+    background: rgba(255, 255, 255, 0.06) !important;
+    box-shadow: 0 0 0 4px rgba(196, 28, 36, 0.14) !important;
+}
+
+body.page-platform-login .admin-login-check .form-check-label {
+    color: rgba(214, 223, 232, 0.74);
+}
+
+body.page-platform-login .admin-login-check .form-check-input {
+    border-color: rgba(214, 223, 232, 0.32);
+    background-color: rgba(255, 255, 255, 0.04);
+}
+
+body.page-platform-login .admin-login-check .form-check-input:checked {
+    background-color: #c41c24;
+    border-color: #c41c24;
+}
+
+body.page-platform-login .admin-login-submit {
+    min-height: 50px;
+    width: 100%;
+    border: 0 !important;
+    border-radius: 16px;
+    background: linear-gradient(135deg, #d92b34, #a8121b) !important;
+    color: #fff !important;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+    box-shadow: 0 16px 32px rgba(168, 18, 27, 0.26);
+}
+
+body.page-platform-login .admin-login-submit:hover,
+body.page-platform-login .admin-login-submit:focus {
+    background: linear-gradient(135deg, #e0363f, #b5151f) !important;
+    color: #fff !important;
+}
+
+body.page-platform-login .admin-login-card .invalid-feedback,
+body.page-platform-login .admin-login-card .form-text,
+body.page-platform-login .admin-login-card .text-muted {
+    color: rgba(214, 223, 232, 0.66) !important;
+}
+
+@media (max-width: 991.98px) {
+    body.page-platform-login .admin-login-panel {
+        padding: 28px 16px;
+    }
+
+    body.page-platform-login .admin-login-card {
+        padding: 28px 22px 24px;
+        border-radius: 24px;
+    }
+
+    body.page-platform-login .admin-login-title {
+        font-size: 1.7rem;
+    }
+}

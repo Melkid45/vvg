@@ -1,0 +1,11 @@
+Use case: admin login background
+Primary request: a refined abstract cinematic background for a software agency admin login page
+Scene/background: dark architectural space with layered translucent planes, subtle red light bloom, soft atmospheric depth
+Subject: abstract geometric composition with premium motion-design feel
+Action: slow ambient drift and faint light movement only
+Camera: static wide frame, perfectly steady
+Lighting/mood: low-key, polished, modern, controlled contrast
+Color palette: near-black, charcoal, graphite, deep crimson, soft silver
+Style/format: cinematic, minimal, high-end brand background
+Constraints: no people, no faces, no text, no logos, no UI, no objects that imply a real product, safe for use as a login background
+Avoid: clutter, noise, oversharpening, orange tones, purple tones, flicker, fast motion
